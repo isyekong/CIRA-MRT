@@ -1,6 +1,6 @@
 # Group: China Unicom (China)
 # Key: chinaunicom
-# Generated: 2026-12-25T11:21:17Z
+# Generated: 2026-12-29T11:53:33Z
 # Total ASNs: 2
 # ASN List: 4837, 9929
 # Details:
@@ -724,6 +724,7 @@
 2408:8a00:d000::/37
 2408:8a00:e000::/35
 2408:8a01::/36
+2408:8a01:a0ff::/48
 2408:8a02:b110::/44
 2408:8a02:b120::/44
 2408:8a03:ef00::/40
